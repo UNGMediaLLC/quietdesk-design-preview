@@ -132,7 +132,9 @@ h1,h2{letter-spacing:-.035em}
 .beat-nav a,.cta{border-radius:0;border:2px solid var(--chrome);box-shadow:2px 2px 0 var(--bevel)}
 .beat-nav a{text-decoration:none}
 .beat-nav a:hover{background:var(--amber);color:var(--ink)}
-.stop :is(h1,h2):focus-visible{outline:3px solid #966112;outline-offset:var(--space-4)}
+/* Native hash navigation can focus the section; draw keyboard focus on its title instead. */
+#quote:focus,#quote .quote-title:focus:not(:focus-visible){outline:none}
+.stop :is(h1,h2):focus-visible,#quote:focus-visible .quote-title{outline:3px solid #966112;outline-offset:var(--space-4)}
 .quote-title{display:table;background:linear-gradient(#ffedbd,#ffedbd) left center/0% 100% no-repeat}
 .quote-word,.quote-word span{display:inline-block}
 #quote:is(:target,:focus) .quote-title{background-size:100% 100%}
