@@ -197,11 +197,13 @@ h1,h2{letter-spacing:-.035em}
 .quote-contact{gap:var(--space-12)}
 .quote-address{font-size:.875rem;color:var(--muted)}
 .quote-address span{font-weight:650;user-select:all}
-.ride .hero h1{font-size:clamp(1.85rem,4.5vw,2.6rem)}
+/* Keep all three service lines and the quote action in view. */
+.ride .hero h1{font-size:clamp(1.85rem,4.5vw,2.4rem)}
+.ride .hero .stop>div:not(.workbar)>p{margin-block:var(--space-8)}
 @media(width <= 23rem){
   .hero p{margin-block:var(--space-8)}
   .hero .workbar{margin-bottom:var(--space-8)}
-  .ride .hero h1{font-size:1.7rem}
+  .ride .hero h1{font-size:1.6rem}
 }
 </style>
 <body>
@@ -211,7 +213,7 @@ h1,h2{letter-spacing:-.035em}
   <div class="workbar">Quiet Desk / by UNG Media</div>
   <div>
     <p class="label">Document &amp; Data Services<br>Scroll to tidy the desk</p>
-    <h1>Slides worth sharing. Spreadsheets you can trust.</h1>
+    <h1>Slides worth sharing. Spreadsheets you can trust. Files you can find.</h1>
     <p>Turn rough notes into editable slides, PDFs into checked spreadsheets, or scattered files into folders you can search.</p>
     <a class="cta" href="#quote">See what to send for a quote</a>
   </div>
